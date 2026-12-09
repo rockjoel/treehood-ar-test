@@ -10,32 +10,39 @@
     <script src="https://cdn.jsdelivr.net/npm/@8thwall/xrextras@1/dist/xrextras.js" crossorigin="anonymous"></script>
     <script src="https://cdn.jsdelivr.net/npm/@8thwall/landing-page@1/dist/landing-page.js" crossorigin="anonymous"></script>
 
-    <script type="module" crossorigin src="./assets/index-BThCIri6.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DzJ-N-Xa.css">
+    <script type="module" crossorigin src="./assets/index-tJsmjrOb.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-fMKrUZVh.css">
   </head>
   <body>
     <canvas id="camerafeed"></canvas>
-    <button id="campo" type="button">Vedi tutto il campo</button>
+    <button id="campo" type="button">Schermo pieno</button>
+    <div id="numeri"></div>
 
     <div id="caricamento" class="velo">Carico i fiori…</div>
 
     <div id="pannello" class="pannello">
-      <p class="pannello__titolo">Adatta al tuo vaso</p>
-
-      <label class="campo">
-        <span>Diametro <b id="v-diametro">16 cm</b></span>
-        <input id="diametro" type="range" min="6" max="36" step="1" value="16" />
-      </label>
-
-      <label class="campo">
-        <span>Altezza <b id="v-altezza">20 cm</b></span>
-        <input id="altezza" type="range" min="6" max="35" step="1" value="20" />
-      </label>
-
-      <p class="pannello__nota">Centra l’apertura del vaso nell’anello azzurro, poi tocca Blocca.</p>
-
       <div class="riga">
-        <button id="blocca" class="tasto">Blocca</button>
+        <button id="apri" class="tasto tasto--piatto" type="button">Vaso 16 × 20 cm</button>
+        <button id="blocca" class="tasto" type="button">Blocca</button>
+      </div>
+
+      <div id="regolazioni" hidden>
+        <label class="campo">
+          <span>Diametro <b id="v-diametro">16 cm</b></span>
+          <input id="diametro" type="range" min="6" max="36" step="1" value="16" />
+        </label>
+
+        <label class="campo">
+          <span>Altezza <b id="v-altezza">20 cm</b></span>
+          <input id="altezza" type="range" min="6" max="35" step="1" value="20" />
+        </label>
+
+        <label class="campo">
+          <span>Grandezza <b id="v-grandezza">100%</b></span>
+          <input id="grandezza" type="range" min="40" max="250" step="5" value="100" />
+        </label>
+
+        <p class="pannello__nota">Centra l'apertura del vaso nell'anello azzurro, poi tocca Blocca.</p>
       </div>
     </div>
 
