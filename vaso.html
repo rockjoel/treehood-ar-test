@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <title>TreeHood — il mazzo nel tuo vaso</title>
+    <meta name="theme-color" content="#f6f1e7" />
+
+    <script src="https://cdn.jsdelivr.net/npm/@8thwall/engine-binary@1/dist/xr.js" async crossorigin="anonymous" data-preload-chunks="slam"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@8thwall/xrextras@1/dist/xrextras.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@8thwall/landing-page@1/dist/landing-page.js" crossorigin="anonymous"></script>
+
+    <script type="module" crossorigin src="./assets/vaso-B7f3X3-o.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/vaso-D0XBhOZ8.css">
+  </head>
+  <body>
+    <canvas id="camerafeed"></canvas>
+
+    <div id="caricamento" class="velo">Carico i fiori…</div>
+
+    <div id="barra" class="barra">
+      <p id="stato-testo">Punta l’apertura del vaso, al centro.</p>
+      <button id="posiziona" class="tasto" disabled>Posiziona</button>
+    </div>
+
+    <div id="pannello" class="pannello" hidden>
+      <p class="pannello__titolo">Adatta al tuo vaso</p>
+
+      <label class="campo">
+        <span>Diametro <b id="v-diametro">16 cm</b></span>
+        <input id="diametro" type="range" min="6" max="36" step="1" value="16" />
+      </label>
+
+      <label class="campo">
+        <span>Altezza <b id="v-altezza">20 cm</b></span>
+        <input id="altezza" type="range" min="6" max="35" step="1" value="20" />
+      </label>
+
+      <p class="pannello__nota">Trascina il dito per spostare il mazzo sul vaso.</p>
+
+      <div class="riga">
+        <button id="blocca" class="tasto">Blocca</button>
+        <button id="reset" class="tasto tasto--piatto">Ricomincia</button>
+      </div>
+    </div>
+
+    <div id="fatto" class="velo basso" hidden>
+      Fatto. Gira intorno al vaso.
+      <button id="ricomincia" class="tasto tasto--piatto tasto--piccolo">Ricomincia</button>
+    </div>
+
+  </body>
+</html>
