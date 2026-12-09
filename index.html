@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <title>TreeHood — il mazzo nel tuo vaso</title>
+    <meta name="theme-color" content="#f6f1e7" />
+
+    <script src="https://cdn.jsdelivr.net/npm/@8thwall/engine-binary@1/dist/xr.js" async crossorigin="anonymous" data-preload-chunks="slam"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@8thwall/xrextras@1/dist/xrextras.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@8thwall/landing-page@1/dist/landing-page.js" crossorigin="anonymous"></script>
+
+    <script type="module" crossorigin src="./assets/index-2kKh21cz.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-WxK6NlZ2.css">
+  </head>
+  <body>
+    <canvas id="camerafeed"></canvas>
+
+    <div id="caricamento" class="velo">Carico i fiori…</div>
+
+    <div id="suggerimento" class="velo basso" hidden>
+      Inquadra il tuo vaso, poi tocca il tavolo accanto.
+    </div>
+
+    <div id="pannello" class="pannello" hidden>
+      <p class="pannello__titolo">Adatta al tuo vaso</p>
+
+      <label class="campo">
+        <span>Diametro <b id="v-diametro">12 cm</b></span>
+        <input id="diametro" type="range" min="6" max="24" step="1" value="12" />
+      </label>
+
+      <label class="campo">
+        <span>Altezza <b id="v-altezza">20 cm</b></span>
+        <input id="altezza" type="range" min="6" max="35" step="1" value="20" />
+      </label>
+
+      <div class="riga">
+        <button id="blocca" class="tasto">Blocca</button>
+        <button id="reset" class="tasto tasto--piatto">Ricomincia</button>
+      </div>
+    </div>
+
+    <div id="fatto" class="velo basso" hidden>Fatto. Gira intorno al vaso.</div>
+
+  </body>
+</html>
